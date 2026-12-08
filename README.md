@@ -55,12 +55,6 @@
 > Note that the depending on your OS, Python version, and dependencies your results might be slightly differ. However, they
 > should this be similar to the examples in the book. 
 
-## 🤝 Renoise：会规划镜头的 AI Agent + 自由编排的画布
-
-[![Renoise：面向创作者和企业的 AI 内容工作室](assets/renoise.png)](https://renoise.ai/?utm_medium=github&utm_source=bbruceyuan-llms-zero-to-hero-ivor-202610)
-
-[Renoise](https://renoise.ai/?utm_medium=github&utm_source=bbruceyuan-llms-zero-to-hero-ivor-202610) 是一个把 AI Agent 和画布放在同一个工作台里的 AI 视频、图片创作平台。不会写提示词也没关系：用大白话跟 Renoise Agent 说你想拍什么，它会追问细节、写好提示词、把需求拆成一组镜头，先出角色图再喂给后面每个镜头，保证人物不走样；生成前会列清每条任务的参数和要花多少积分，你确认了才提交。生成结果自动铺在旁边的画布上，想自己控场就直接在画布上连线、改节点，把上一镜的尾帧一键抽出来当下一镜的首帧，改好的节点还能拖回对话让 Agent 接着改。底层可选 Seedance、Kling、GPT Image、Nano Banana 等 29 个顶尖模型。学完大模型原理，不妨来看看一个 Agent 是怎么把多模态模型串成一条创作流水线的。 [去 Renoise 试试](https://renoise.ai/?utm_medium=github&utm_source=bbruceyuan-llms-zero-to-hero-ivor-202610)
-
 ## 其他资源
 
 We attempted to put as much information into the book without it being overwhelming. However, even with a 400-page book there is still much to discover! If you are interested in similar illustrated/visual guides we created, these might be of interest to you:
